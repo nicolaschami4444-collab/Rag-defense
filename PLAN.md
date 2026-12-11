@@ -8,8 +8,8 @@ Après chaque session : cocher, et ajouter 2 lignes dans « Notes ».
 
 ## Semaine 0 — Installation (avant janvier, ~3 h)
 - [ ] Créer le dépôt GitHub `rag-defense` (public) et le cloner
-- [ ] Installer `uv`, Python, Ollama, Claude Code
-- [ ] Télécharger un petit modèle Mistral et un modèle d'embedding avec Ollama ; vérifier qu'ils tournent sur le Mac
+- [x] Installer `uv`, Python, Ollama, Claude Code
+- [x] Télécharger un petit modèle Mistral et un modèle d'embedding avec Ollama ; vérifier qu'ils tournent sur le Mac
 - [ ] Créer une clé API Mistral (pour la comparaison en semaine 6), la mettre dans `.env`
 - [ ] Copier `CLAUDE.md` et `PLAN.md` dans le dépôt, premier commit
 - **Livrable :** le modèle local répond à « Bonjour » depuis un script Python de 10 lignes
@@ -77,3 +77,5 @@ Après chaque session : cocher, et ajouter 2 lignes dans « Notes ».
 
 ## Notes
 <!-- Après chaque session : date, ce qui a été fait, ce qui bloque (2 lignes max) -->
+- 2026-12-11 : uv 0.13.13, Ollama, ministral-3:8b (6 Go) et bge-m3 (1,2 Go) installés ; premier mot en moins de 1 s. `bonjour.py` répond via Python.
+  Reste semaine 0 : dépôt GitHub + premier commit, clé API Mistral dans `.env`.
